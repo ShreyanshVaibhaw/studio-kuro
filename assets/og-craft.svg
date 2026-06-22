@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="The craft of identity - Studio Kuro journal">
+  <rect width="1200" height="630" fill="#121212"/>
+  <g fill="none" stroke="#2a2a2a" stroke-width="3"><line x1="800" y1="60" x2="800" y2="570"/><line x1="1000" y1="60" x2="1000" y2="570"/></g>
+  <circle cx="900" cy="200" r="60" fill="#c8ff00"/>
+  <rect x="850" y="350" width="100" height="100" fill="none" stroke="#c8ff00" stroke-width="8"/>
+  <text x="80" y="290" fill="#f4f4f0" font-family="Space Grotesk, Arial, sans-serif" font-size="80" font-weight="700">The craft</text>
+  <text x="80" y="380" fill="#c8ff00" font-family="Space Grotesk, Arial, sans-serif" font-size="80" font-weight="700">of identity</text>
+  <text x="84" y="470" fill="#a3a39c" font-family="Space Grotesk, Arial, sans-serif" font-size="32" font-weight="500">Journal · Studio Kuro</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Kinetic Festival - Studio Kuro case study">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <g stroke="#c8ff00" stroke-width="10"><line x1="0" y1="140" x2="1200" y2="80"/><line x1="0" y1="320" x2="1200" y2="260"/><line x1="0" y1="500" x2="1200" y2="440"/></g>
+  <rect x="80" y="240" width="480" height="150" fill="#c8ff00"/>
+  <text x="110" y="345" fill="#0a0a0a" font-family="Space Grotesk, Arial, sans-serif" font-size="80" font-weight="700">KINETIC</text>
+  <text x="84" y="560" fill="#f4f4f0" font-family="Space Grotesk, Arial, sans-serif" font-size="34" font-weight="600">Festival identity · Studio Kuro</text>
+</svg>

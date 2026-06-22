@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shreyanshvaibhaw.github.io/studio-kuro/sitemap.xml
